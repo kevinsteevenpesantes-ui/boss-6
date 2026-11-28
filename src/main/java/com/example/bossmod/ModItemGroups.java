@@ -18,7 +18,6 @@ public final class ModItemGroups {
                     .entries((displayContext, entries) -> {
                         entries.add(ModItems.CONSUMED_SKELETON_SPAWN_EGG);
                         entries.add(ModItems.DARK_SKELETON_SPAWN_EGG);
-                        entries.add(ModItems.COBBLESTONE_SKELETON_SPAWN_EGG);
                         entries.add(ModItems.COBBLESTONE_ZOMBIE_SPAWN_EGG);
                         entries.add(ModItems.DARK_COBBLESTONE_ZOMBIE_SPAWN_EGG);
                         entries.add(ModItems.CONSUMED_ZOMBIE_SPAWN_EGG);
