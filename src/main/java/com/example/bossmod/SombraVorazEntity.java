@@ -27,9 +27,9 @@ import net.minecraft.util.math.ChunkPos;
 import net.minecraft.world.World;
 
 public class SombraVorazEntity extends HostileEntity {
-    public static final float PHASE_1_MAX_HEALTH = 6000.0F;   // 3,000 corazones
-    public static final float PHASE_2_MAX_HEALTH = 14000.0F;  // 7,000 corazones
-    public static final float PHASE_3_MAX_HEALTH = 36000.0F;  // 18,000 corazones
+    public static final float PHASE_1_MAX_HEALTH = 6000.0F;
+    public static final float PHASE_2_MAX_HEALTH = 14000.0F;
+    public static final float PHASE_3_MAX_HEALTH = 36000.0F;
     public static final float DAMAGE_MULTIPLIER = 3.0F;
     public static final int SUMMON_PER_TYPE = 30;
 
@@ -136,7 +136,6 @@ public class SombraVorazEntity extends HostileEntity {
         EntityType<?>[] minionTypes = {
                 ModEntities.CONSUMED_SKELETON,
                 ModEntities.DARK_SKELETON,
-                ModEntities.COBBLESTONE_SKELETON,
                 ModEntities.COBBLESTONE_ZOMBIE,
                 ModEntities.DARK_COBBLESTONE_ZOMBIE,
                 ModEntities.CONSUMED_ZOMBIE,
