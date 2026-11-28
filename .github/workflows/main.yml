@@ -26,3 +26,12 @@ jobs:
 
       - name: Build mod jar
         run: gradle build
+
+      - name: Upload mod jar
+        uses: actions/upload-artifact@v4
+        with:
+          name: bossmod-jar
+          path: |
+            build/libs/*.jar
+            !build/libs/*-sources.jar
+            !build/libs/*-dev.jar
