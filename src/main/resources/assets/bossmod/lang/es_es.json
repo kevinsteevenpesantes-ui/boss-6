@@ -1,7 +1,21 @@
 {
   "itemGroup.bossmod.spawn_eggs": "Boss Mod: Huevos Generadores",
+  "entity.bossmod.consumed_skeleton": "Esqueleto Consumido",
+  "entity.bossmod.dark_skeleton": "Esqueleto Oscuro",
+  "entity.bossmod.cobblestone_skeleton": "Esqueleto Cobblestone",
+  "entity.bossmod.cobblestone_zombie": "Zombie Cobblestone",
+  "entity.bossmod.dark_cobblestone_zombie": "Zombie Cobblestone Oscuro",
+  "entity.bossmod.consumed_zombie": "Zombie Consumido",
+  "entity.bossmod.cobblestone_spider": "Araña Cobblestone",
+  "entity.bossmod.mini_boss_oscuro": "Mini Boss Oscuro",
+  "entity.bossmod.sombra_voraz": "Sombra Voraz",
   "item.bossmod.consumed_skeleton_spawn_egg": "Huevo generador de Esqueleto Consumido",
   "item.bossmod.dark_skeleton_spawn_egg": "Huevo generador de Esqueleto Oscuro",
-  "entity.bossmod.consumed_skeleton": "Esqueleto Consumido",
-  "entity.bossmod.dark_skeleton": "Esqueleto Oscuro"
+  "item.bossmod.cobblestone_skeleton_spawn_egg": "Huevo generador de Esqueleto Cobblestone",
+  "item.bossmod.cobblestone_zombie_spawn_egg": "Huevo generador de Zombie Cobblestone",
+  "item.bossmod.dark_cobblestone_zombie_spawn_egg": "Huevo generador de Zombie Cobblestone Oscuro",
+  "item.bossmod.consumed_zombie_spawn_egg": "Huevo generador de Zombie Consumido",
+  "item.bossmod.cobblestone_spider_spawn_egg": "Huevo generador de Araña Cobblestone",
+  "item.bossmod.mini_boss_oscuro_spawn_egg": "Huevo generador de Mini Boss Oscuro",
+  "item.bossmod.sombra_voraz_spawn_egg": "Huevo generador de Sombra Voraz"
 }
