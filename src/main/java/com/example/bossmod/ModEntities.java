@@ -17,7 +17,6 @@ import net.minecraft.util.Identifier;
 public final class ModEntities {
     public static final RegistryKey<EntityType<?>> CONSUMED_SKELETON_KEY = keyOf("consumed_skeleton");
     public static final RegistryKey<EntityType<?>> DARK_SKELETON_KEY = keyOf("dark_skeleton");
-    public static final RegistryKey<EntityType<?>> COBBLESTONE_SKELETON_KEY = keyOf("cobblestone_skeleton");
     public static final RegistryKey<EntityType<?>> COBBLESTONE_ZOMBIE_KEY = keyOf("cobblestone_zombie");
     public static final RegistryKey<EntityType<?>> DARK_COBBLESTONE_ZOMBIE_KEY = keyOf("dark_cobblestone_zombie");
     public static final RegistryKey<EntityType<?>> CONSUMED_ZOMBIE_KEY = keyOf("consumed_zombie");
@@ -32,10 +31,6 @@ public final class ModEntities {
     public static final EntityType<DarkSkeletonEntity> DARK_SKELETON = register(
             DARK_SKELETON_KEY,
             EntityType.Builder.create(DarkSkeletonEntity::new, SpawnGroup.MONSTER).dimensions(0.6F, 1.99F)
-    );
-    public static final EntityType<CobblestoneSkeletonEntity> COBBLESTONE_SKELETON = register(
-            COBBLESTONE_SKELETON_KEY,
-            EntityType.Builder.create(CobblestoneSkeletonEntity::new, SpawnGroup.MONSTER).dimensions(0.6F, 1.99F)
     );
     public static final EntityType<CobblestoneZombieEntity> COBBLESTONE_ZOMBIE = register(
             COBBLESTONE_ZOMBIE_KEY,
@@ -90,13 +85,6 @@ public final class ModEntities {
                         .add(EntityAttributes.MAX_HEALTH, 50.0)
                         .add(EntityAttributes.MOVEMENT_SPEED, 0.28)
                         .add(EntityAttributes.ATTACK_DAMAGE, 6.0 * SombraVorazEntity.DAMAGE_MULTIPLIER)
-        );
-        FabricDefaultAttributeRegistry.register(
-                COBBLESTONE_SKELETON,
-                HostileEntity.createHostileAttributes()
-                        .add(EntityAttributes.MAX_HEALTH, 55.0)
-                        .add(EntityAttributes.MOVEMENT_SPEED, 0.25)
-                        .add(EntityAttributes.ATTACK_DAMAGE, 5.5 * SombraVorazEntity.DAMAGE_MULTIPLIER)
         );
 
         FabricDefaultAttributeRegistry.register(
