@@ -1,7 +1,21 @@
 {
   "itemGroup.bossmod.spawn_eggs": "Boss Mod: Spawn Eggs",
+  "entity.bossmod.consumed_skeleton": "Consumed Skeleton",
+  "entity.bossmod.dark_skeleton": "Dark Skeleton",
+  "entity.bossmod.cobblestone_skeleton": "Cobblestone Skeleton",
+  "entity.bossmod.cobblestone_zombie": "Cobblestone Zombie",
+  "entity.bossmod.dark_cobblestone_zombie": "Dark Cobblestone Zombie",
+  "entity.bossmod.consumed_zombie": "Consumed Zombie",
+  "entity.bossmod.cobblestone_spider": "Cobblestone Spider",
+  "entity.bossmod.mini_boss_oscuro": "Dark Mini Boss",
+  "entity.bossmod.sombra_voraz": "Sombra Voraz",
   "item.bossmod.consumed_skeleton_spawn_egg": "Consumed Skeleton Spawn Egg",
   "item.bossmod.dark_skeleton_spawn_egg": "Dark Skeleton Spawn Egg",
-  "entity.bossmod.consumed_skeleton": "Consumed Skeleton",
-  "entity.bossmod.dark_skeleton": "Dark Skeleton"
+  "item.bossmod.cobblestone_skeleton_spawn_egg": "Cobblestone Skeleton Spawn Egg",
+  "item.bossmod.cobblestone_zombie_spawn_egg": "Cobblestone Zombie Spawn Egg",
+  "item.bossmod.dark_cobblestone_zombie_spawn_egg": "Dark Cobblestone Zombie Spawn Egg",
+  "item.bossmod.consumed_zombie_spawn_egg": "Consumed Zombie Spawn Egg",
+  "item.bossmod.cobblestone_spider_spawn_egg": "Cobblestone Spider Spawn Egg",
+  "item.bossmod.mini_boss_oscuro_spawn_egg": "Dark Mini Boss Spawn Egg",
+  "item.bossmod.sombra_voraz_spawn_egg": "Sombra Voraz Spawn Egg"
 }
