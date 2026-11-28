@@ -1,0 +1,7 @@
+{
+  "itemGroup.bossmod.spawn_eggs": "Boss Mod: Spawn Eggs",
+  "item.bossmod.consumed_skeleton_spawn_egg": "Consumed Skeleton Spawn Egg",
+  "item.bossmod.dark_skeleton_spawn_egg": "Dark Skeleton Spawn Egg",
+  "entity.bossmod.consumed_skeleton": "Consumed Skeleton",
+  "entity.bossmod.dark_skeleton": "Dark Skeleton"
+}
