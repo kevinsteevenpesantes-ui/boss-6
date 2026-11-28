@@ -14,7 +14,7 @@ public class DarkCobblestoneZombieEntity extends ZombieEntity {
     }
 
     @Override
-    protected void onPlayerCollision(PlayerEntity player) {
+    public void onPlayerCollision(PlayerEntity player) {
         super.onPlayerCollision(player);
         if (!this.getWorld().isClient && this.canSee(player)) {
             player.addStatusEffect(new StatusEffectInstance(StatusEffects.BLINDNESS, 100, 0));
