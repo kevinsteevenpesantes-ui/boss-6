@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "bossmod",
+  "version": "${version}",
+  "name": "Boss Mod",
+  "description": "Custom bosses and skeleton mobs with a dedicated Spawn Eggs creative tab.",
+  "authors": [
+    "BossMod Author"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/bossmod/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.bossmod.BossMod"
+    ]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": ">=0.119.2"
+  }
+}
