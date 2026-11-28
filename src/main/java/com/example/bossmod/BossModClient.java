@@ -8,7 +8,7 @@ import net.minecraft.client.render.entity.model.BipedEntityModel;
 import net.minecraft.client.render.entity.model.EntityModelLayers;
 import net.minecraft.client.render.entity.model.SpiderEntityModel;
 import net.minecraft.client.render.entity.state.BipedEntityRenderState;
-import net.minecraft.client.render.entity.state.SpiderEntityRenderState;
+import net.minecraft.client.render.entity.state.LivingEntityRenderState;
 import net.minecraft.entity.mob.HostileEntity;
 import net.minecraft.entity.mob.SpiderEntity;
 import net.minecraft.util.Identifier;
@@ -60,7 +60,7 @@ public class BossModClient implements ClientModInitializer {
         }
     }
 
-    private static final class CustomSpiderRenderer extends MobEntityRenderer<SpiderEntity, SpiderEntityRenderState, SpiderEntityModel> {
+    private static final class CustomSpiderRenderer extends MobEntityRenderer<SpiderEntity, LivingEntityRenderState, SpiderEntityModel> {
         private final Identifier texture;
 
         public CustomSpiderRenderer(EntityRendererFactory.Context context, Identifier texture, float shadowRadius) {
@@ -69,12 +69,12 @@ public class BossModClient implements ClientModInitializer {
         }
 
         @Override
-        public SpiderEntityRenderState createRenderState() {
-            return new SpiderEntityRenderState();
+        public LivingEntityRenderState createRenderState() {
+            return new LivingEntityRenderState();
         }
 
         @Override
-        public Identifier getTexture(SpiderEntityRenderState state) {
+        public Identifier getTexture(LivingEntityRenderState state) {
             return this.texture;
         }
     }
