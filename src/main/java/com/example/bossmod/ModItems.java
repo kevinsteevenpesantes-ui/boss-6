@@ -27,7 +27,6 @@ public final class ModItems {
 
     private static Item registerSpawnEgg(String name, EntityType<? extends MobEntity> entityType, int primaryColor, int secondaryColor) {
         RegistryKey<Item> key = RegistryKey.of(RegistryKeys.ITEM, Identifier.of(BossMod.MOD_ID, name));
-        // No se añaden a otras pestañas creativas para mantenerlos separados en SPAWN_EGGS_GROUP
         return Registry.register(
                 Registries.ITEM,
                 key,
