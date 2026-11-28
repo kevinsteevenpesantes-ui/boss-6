@@ -6,6 +6,8 @@ import net.minecraft.entity.effect.StatusEffects;
 import net.minecraft.entity.mob.AbstractSkeletonEntity;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.item.ItemStack;
+import net.minecraft.sound.SoundEvent;
+import net.minecraft.sound.SoundEvents;
 import net.minecraft.world.World;
 
 public class DarkSkeletonEntity extends AbstractSkeletonEntity {
@@ -14,7 +16,12 @@ public class DarkSkeletonEntity extends AbstractSkeletonEntity {
     }
 
     @Override
-    protected void onPlayerCollision(PlayerEntity player) {
+    protected SoundEvent getStepSound() {
+        return SoundEvents.ENTITY_SKELETON_STEP;
+    }
+
+    @Override
+    public void onPlayerCollision(PlayerEntity player) {
         super.onPlayerCollision(player);
         if (!this.getWorld().isClient && this.canSee(player)) {
             player.addStatusEffect(new StatusEffectInstance(StatusEffects.DARKNESS, 100, 0));
