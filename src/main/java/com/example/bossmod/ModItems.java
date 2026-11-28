@@ -13,7 +13,6 @@ import net.minecraft.util.Identifier;
 public final class ModItems {
     public static final Item CONSUMED_SKELETON_SPAWN_EGG = registerSpawnEgg("consumed_skeleton_spawn_egg", ModEntities.CONSUMED_SKELETON, 0x2D3A2E, 0x7BA05B);
     public static final Item DARK_SKELETON_SPAWN_EGG = registerSpawnEgg("dark_skeleton_spawn_egg", ModEntities.DARK_SKELETON, 0x1A1824, 0x6E3B9E);
-    public static final Item COBBLESTONE_SKELETON_SPAWN_EGG = registerSpawnEgg("cobblestone_skeleton_spawn_egg", ModEntities.COBBLESTONE_SKELETON, 0x6E6E6E, 0xB8B8B8);
 
     public static final Item COBBLESTONE_ZOMBIE_SPAWN_EGG = registerSpawnEgg("cobblestone_zombie_spawn_egg", ModEntities.COBBLESTONE_ZOMBIE, 0x5A5A5A, 0x4E7A45);
     public static final Item DARK_COBBLESTONE_ZOMBIE_SPAWN_EGG = registerSpawnEgg("dark_cobblestone_zombie_spawn_egg", ModEntities.DARK_COBBLESTONE_ZOMBIE, 0x24222E, 0x553C7B);
