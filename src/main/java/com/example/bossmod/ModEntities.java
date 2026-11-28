@@ -6,7 +6,6 @@ import net.minecraft.entity.SpawnGroup;
 import net.minecraft.entity.attribute.EntityAttributes;
 import net.minecraft.entity.mob.HostileEntity;
 import net.minecraft.entity.mob.SpiderEntity;
-import net.minecraft.entity.mob.WardenEntity;
 import net.minecraft.entity.mob.ZombieEntity;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
@@ -119,10 +118,11 @@ public final class ModEntities {
 
         FabricDefaultAttributeRegistry.register(
                 MINI_BOSS_OSCURO,
-                WardenEntity.createWardenAttributes()
+                HostileEntity.createHostileAttributes()
                         .add(EntityAttributes.MAX_HEALTH, 800.0)
                         .add(EntityAttributes.MOVEMENT_SPEED, 0.33)
                         .add(EntityAttributes.ATTACK_DAMAGE, 24.0 * SombraVorazEntity.DAMAGE_MULTIPLIER)
+                        .add(EntityAttributes.KNOCKBACK_RESISTANCE, 0.8)
         );
 
         FabricDefaultAttributeRegistry.register(
